@@ -1,0 +1,5 @@
+1. https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api
+
+2. https://www.promptingguide.ai/techniques
+
+3. https://claude.ai/public/artifacts/3796db7e-4ef1-4cab-b70c-d045778f23ec
